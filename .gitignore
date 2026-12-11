@@ -1,0 +1,34 @@
+# Katalogi kompilacji Delphi (biblioteki .so, APK, pliki .dcu)
+Android/
+Android64/
+Win32/
+Win64/
+OSX32/
+OSX64/
+iOSDevice64/
+iOSSimulator/
+Linux64/
+
+# Kopie zapasowe i pliki robocze IDE
+__history/
+__recovery/
+*.~*
+*.dproj.local
+*.groupproj.local
+*.identcache
+*.dsk
+*.stat
+*.tvsconfig
+*.bak
+
+# Wyniki kompilacji poza katalogami platform
+*.dcu
+*.exe
+*.so
+*.apk
+*.aab
+*.map
+*.drc
+
+# Dane aplikacji (baza z przejazdami i ustawieniami)
+*.db
